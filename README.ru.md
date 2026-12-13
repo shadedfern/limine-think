@@ -23,4 +23,4 @@
 
 ## Смотрите также
 
-[Solstice](https://github.com/shadedfern/solstice-dots) · [Moonstice](https://github.com/shadedfern/moonstice-windots)
+**Solstice** · [Desktop](https://github.com/shadedfern/solstice-dots) · [Vesktop](https://github.com/shadedfern/solstice-vesktop) · [Zen](https://github.com/shadedfern/solstice-zen) · [Editors](https://github.com/shadedfern/solstice-editors) · [Obsidian](https://github.com/shadedfern/solstice-obsidian) · **Think** · [Moonstice](https://github.com/shadedfern/moonstice-windots)
