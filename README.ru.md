@@ -41,6 +41,14 @@
 
 При изменении фона обновите хеш и выполните [проверки](AGENTS.md#verification). Для проверки отображения используйте отдельную виртуальную машину с UEFI. В отчёте укажите версию Limine, разрешение и результат проверки длинных пунктов меню.
 
+## Выпуски
+
+[GitHub Actions](https://github.com/shadedfern/limine-think/blob/main/.github/workflows/theme.yml) проверяет глобальные параметры, хеш и изображения, собирает `limine-think.zip` и `SHA256SUMS`. После push или ручного запуска на main создаётся черновик. Перед публикацией проверьте меню в UEFI и происхождение архива.
+
+```sh
+gh attestation verify limine-think.zip --repo shadedfern/limine-think --signer-workflow shadedfern/limine-think/.github/workflows/theme.yml --source-ref refs/heads/main
+```
+
 ## Смотрите также
 
 [Solstice](https://github.com/shadedfern/solstice-dots) · **Think** · [Moonstice](https://github.com/shadedfern/moonstice-windots)

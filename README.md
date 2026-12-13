@@ -41,6 +41,14 @@ To revert, restore the original settings and wallpaper. See the [Limine configur
 
 After editing the wallpaper, update its digest and run the [asset checks](AGENTS.md#verification). Test rendering in a disposable UEFI virtual machine. Include the Limine version, resolution and results for long menu entries in your report.
 
+## Releases
+
+[GitHub Actions](https://github.com/shadedfern/limine-think/blob/main/.github/workflows/theme.yml) checks the global options, digest and images, then builds `limine-think.zip` and `SHA256SUMS`. Pushes and manual runs on main stage a draft. Check the menu in UEFI and verify provenance before publishing.
+
+```sh
+gh attestation verify limine-think.zip --repo shadedfern/limine-think --signer-workflow shadedfern/limine-think/.github/workflows/theme.yml --source-ref refs/heads/main
+```
+
 ## See also
 
 [Solstice](https://github.com/shadedfern/solstice-dots) · **Think** · [Moonstice](https://github.com/shadedfern/moonstice-windots)
